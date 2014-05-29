@@ -11,3 +11,10 @@ then in your mindapp views or controller just access $xvars['p'] you will see:
     $xvars['p']['id'] = '3'
     $xvars['p']['confirm'] = 'yes'
 
+Other initial data also keeps in $xvars, you can see them by putting
+
+    <%= debug $xvars %>
+
+in your mindapp view
+
+
